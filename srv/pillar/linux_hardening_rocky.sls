@@ -43,7 +43,9 @@ linux_hardening:
 
   # Checks listed here only raise hardening/alert events and are never fixed
   # automatically. Useful while rolling out, e.g. [sudoers, firewalld, selinux].
-  alert_only: []
+  alert_only:
+    - sshd
+    - sudoers
 
   # 1. SSH settings in effect, verified with `sshd -T`. Rocky 9's sshd_config
   #    starts with `Include /etc/ssh/sshd_config.d/*.conf` and sshd keeps the
