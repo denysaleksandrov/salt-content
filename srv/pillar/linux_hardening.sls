@@ -34,7 +34,9 @@ linux_hardening:
 
   # Checks listed here only raise hardening/alert events and are never fixed
   # automatically. Useful while rolling out, e.g. [sudoers, ufw].
-  alert_only: []
+  alert_only:
+    - sshd
+    - sudoers
 
   # 1. SSH settings in effect, verified with `sshd -T` (which reads drop-ins).
   #    sshd keeps the first value it reads, and cloud images ship
